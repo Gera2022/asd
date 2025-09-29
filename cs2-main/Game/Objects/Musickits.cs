@@ -1,0 +1,85 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace cs2.Game.Objects
+{
+    public class Musickits
+    {
+        public enum Kits
+        {
+            CounterStrike2 = 1,
+            MusicNotNamed = 2,
+            CrimsonAssault = 3,
+            Sharpened = 4,
+            Insurgency = 5,
+            AD8 = 6,
+            HighNoon = 7,
+            DeathsHeadDemolition = 8,
+            DesertFire = 9,
+            LNOE = 10,
+            Metal = 11,
+            AllIWantForChristmas = 12,
+            IsoRhythm = 13,
+            ForNoMankind = 14,
+            HotlineMiami = 15,
+            The8BitKit = 16,
+            TheTalosPrinciple = 17,
+            Battlepack = 18,
+            MOLOTOV = 19,
+            UberBlastoPhone = 20,
+            HazardousEnvironments = 21,
+            Headshot = 22,
+            TotalDomination = 23,
+            IAm = 24,
+            Diamonds = 25,
+            Invasion = 26,
+            LionsMouth = 27,
+            SpongeFingerz = 28,
+            Aggressive = 29,
+            JavaHavanaFunkaloo = 30,
+            MomentsCSGO = 31,
+            Disgusting = 32,
+            TheGoodYouth = 33,
+            FREE = 34,
+            LifesNotOutToGetYou = 35,
+            Backbone = 36,
+            GLA = 37,
+            Arena = 38,
+            EZ4ENCE = 39,
+            Halo = 40,
+            KingScar = 41,
+            AlxyAntiCitizen = 42,
+            Bachram = 43,
+            TacoTruck = 44,
+            EyeOfTheDragon = 45,
+            MUDDForce = 46,
+            NeoNoir = 47,
+            Bodacious = 48,
+            Drifter = 49,
+            AllForDust = 50,
+            Hades = 51,
+            TheLowfilePack = 52,
+            ChainSawLXADXUT = 53,
+            MochaPetal = 54,
+            YellowMagic = 55,
+            Vici = 56,
+            AtroBellum = 57,
+            WorkHardPlayHard = 58,
+            Kolibri = 59,
+            Umad = 60,
+            FlashBangDance = 61,
+            HeadingForTheSource = 62,
+            Void = 63,
+            Shooters = 64,
+            Dashstar = 65,
+            GothicLuxury = 66,
+            LockMeUp = 67,
+            HuaLian = 68,
+            Ultimate = 69,
+            CSGO = 70
+        }
+    }
+}

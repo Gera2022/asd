@@ -1,0 +1,258 @@
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\cs2.exe
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\cs2.deps.json
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\swed64.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.csproj.CopyComplete
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\refint\cs2.dll
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\gszab\Desktop\cs2-cheat-main\cs2-private-main\cs2\cs2\obj\Release\net8.0\ref\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\cs2.deps.json
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\refint\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\ref\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\cs2.exe
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\cs2.deps.json
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\swed64.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.csproj.CopyComplete
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\refint\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\gszab\Desktop\cs2-main\cs2-main\obj\Release\net8.0\ref\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.Asio.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.Core.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.Midi.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.Wasapi.dll
+C:\Users\gszab\Desktop\cs2-main\cs2-main\bin\Release\net8.0\NAudio.WinMM.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\cs2.exe
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\cs2.deps.json
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\cs2.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\cs2.pdb
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\swed64.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.csproj.Up2Date
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\refint\cs2.dll
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.pdb
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\szabo\OneDrive\Asztali gép\cs2-main\obj\Release\net8.0\ref\cs2.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\cs2.exe
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Audio.OpenAL.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Compute.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Core.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Graphics.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Input.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Mathematics.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Common.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Desktop.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\OpenTK.Windowing.GraphicsLibraryFramework.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\swed64.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\System.Drawing.Common.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw-wayland.so.3.3
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw.so.3.3
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\osx-arm64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\osx-x64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\glfw3.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\glfw3.dll
+C:\Users\gszab\Desktop\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.csproj.CopyComplete
+C:\Users\gszab\Desktop\cs2-main\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\cs2.exe
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\cs2.deps.json
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Audio.OpenAL.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Compute.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Core.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Graphics.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Input.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Mathematics.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Common.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Desktop.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\OpenTK.Windowing.GraphicsLibraryFramework.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\swed64.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\System.Drawing.Common.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw-wayland.so.3.3
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw.so.3.3
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\osx-arm64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\osx-x64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\glfw3.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\glfw3.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.csproj.CopyComplete
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\refint\cs2.dll
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\gszab\Desktop\cheat\cs2-main\obj\Release\net8.0\ref\cs2.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\cs2.exe
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\cs2.deps.json
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\cs2.runtimeconfig.json
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\ClickableTransparentOverlay.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\ImGui.NET.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Audio.OpenAL.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Compute.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Core.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Graphics.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Input.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Mathematics.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Common.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Windowing.Desktop.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\OpenTK.Windowing.GraphicsLibraryFramework.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\SharpGen.Runtime.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\SharpGen.Runtime.COM.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\SixLabors.ImageSharp.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\swed64.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\System.Drawing.Common.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Vortice.D3DCompiler.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Vortice.Direct3D11.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Vortice.DirectX.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Vortice.DXGI.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\Vortice.Mathematics.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libcimgui.so
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\osx\native\libcimgui.dylib
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win-arm64\native\cimgui.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\cimgui.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\cimgui.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw-wayland.so.3.3
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\linux-x64\native\libglfw.so.3.3
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\osx-arm64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\osx-x64\native\libglfw.3.dylib
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win-x64\native\glfw3.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win-x86\native\glfw3.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\bin\Release\net8.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.csproj.AssemblyReference.cache
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.AssemblyInfoInputs.cache
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.AssemblyInfo.cs
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.csproj.CoreCompileInputs.cache
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.csproj.CopyComplete
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\refint\cs2.dll
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.pdb
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\cs2.genruntimeconfig.cache
+C:\Users\gszab\Desktop\cheats\cheat\cs2\cs2-main\obj\Release\net8.0\ref\cs2.dll

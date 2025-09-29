@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "cs2", "cs2.csproj", "{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Debug|x64.ActiveCfg = Debug|x64
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Debug|x64.Build.0 = Debug|x64
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Release|x64.ActiveCfg = Release|x64
+		{DFBDEDC7-D9D6-41A9-9CA1-02A78B3F1B19}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49B081D9-D014-4506-9B1D-747BC435E97C}
+	EndGlobalSection
+EndGlobal
